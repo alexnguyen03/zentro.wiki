@@ -2,7 +2,6 @@
 
 **[Home](Home)**
 
----
 
 ### 🚀 Getting Started
 - [Installation](Installation)
@@ -10,7 +9,6 @@
 - [Connecting to a Database](Connecting-to-a-Database)
 - [UI Overview](UI-Overview)
 
----
 
 ### 🔌 Connection Management
 - [Managing Connection Profiles](Managing-Connection-Profiles)
@@ -22,7 +20,6 @@
   - [SQL Server](Supported-Databases#sql-server)
   - [SQLite](Supported-Databases#sqlite)
 
----
 
 ### ✏️ SQL Editor
 - [Writing & Running Queries](Writing-and-Running-Queries)
@@ -32,7 +29,6 @@
 - [Query Bookmarks](Query-Bookmarks)
 - [Query Comparison](Query-Comparison)
 
----
 
 ### 🗂️ Schema Explorer
 - [Navigating Database Objects](Navigating-Database-Objects)
@@ -41,7 +37,6 @@
 - [Entity Relationship Diagram](Entity-Relationship-Diagram)
 - [Object Operations](Object-Operations)
 
----
 
 ### 📊 Results & Data
 - [Browsing & Sorting Results](Browsing-and-Sorting-Results)
@@ -50,7 +45,6 @@
 - [Exporting Data](Exporting-Data)
 - [Row Detail View](Row-Detail-View)
 
----
 
 ### 📁 Projects
 - [Managing Projects](Managing-Projects)
@@ -58,21 +52,18 @@
 - [Query Templates](Query-Templates)
 - [Query History](Query-History)
 
----
 
 ### 🔀 Git Tracking
 - [Enabling Git Tracking](Enabling-Git-Tracking)
 - [Viewing History & Diffs](Viewing-History-and-Diffs)
 - [Manual Commits & Restoring](Manual-Commits-and-Restoring)
 
----
 
 ### ⚙️ Settings
 - [Appearance & Themes](Appearance-and-Themes)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Data & Notification Preferences](Data-and-Notification-Preferences)
 
----
 
 ### 🛠️ Developer Guide
 - [Architecture Overview](Architecture-Overview)
