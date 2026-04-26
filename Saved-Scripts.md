@@ -47,4 +47,5 @@ Hover over a script item — a **trash** icon appears on the right. Click it and
 
 ## Auto-Commit Behavior
 
-When Git tracking is enabled for the project, Zentro automatically creates a Git commit each time you save a script. See [Enabling Git Tracking](Enabling-Git-Tracking.md).
+When Git tracking is enabled for the project, Zentro automatically creates a Git commit each time you save a script. See [Enabling Git Tracking](Enabling-Git-Tracking).
+

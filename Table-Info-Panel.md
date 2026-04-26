@@ -52,11 +52,11 @@ A badge on the Columns tab icon shows the number of unsaved changes.
 
 ## Data Tab
 
-Shows a live result grid loaded with `SELECT * FROM schema.table`. Supports the same sorting, filtering, inline editing, and export features as a regular query result. See [Browsing and Sorting Results](Browsing-and-Sorting-Results.md) and [Filtering Results](Filtering-Results.md).
+Shows a live result grid loaded with `SELECT * FROM schema.table`. Supports the same sorting, filtering, inline editing, and export features as a regular query result. See [Browsing and Sorting Results](Browsing-and-Sorting-Results) and [Filtering Results](Filtering-Results).
 
 ## ERD Tab
 
-Shows foreign-key relationships as a diagram. See [Entity-Relationship Diagram](Entity-Relationship-Diagram.md).
+Shows foreign-key relationships as a diagram. See [Entity-Relationship Diagram](Entity-Relationship-Diagram).
 
 ## Keys Tab
 
@@ -79,3 +79,4 @@ Displays the raw `CREATE TABLE` (or `CREATE VIEW`) DDL statement as returned by 
 | Ctrl+S | Save column changes (Columns tab) |
 | Ctrl+F | Focus the column filter input (Columns tab) |
 | Delete / Ctrl+Backspace | Mark selected column rows for deletion |
+

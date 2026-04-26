@@ -29,6 +29,7 @@ Default schema shown by Zentro is `main`.
 
 ## Related
 
-- [Supported Databases](Supported-Databases.md)
-- [Table Info Panel](Table-Info-Panel.md)
-- [Object Operations](Object-Operations.md)
+- [Supported Databases](Supported-Databases)
+- [Table Info Panel](Table-Info-Panel)
+- [Object Operations](Object-Operations)
+

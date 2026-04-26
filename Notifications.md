@@ -27,5 +27,6 @@ These previews use the current placement setting, so you can tune it before norm
 
 ## Related
 
-- [Data Preferences](Data-Preferences.md)
-- [Keyboard Shortcuts](Keyboard-Shortcuts.md)
+- [Data Preferences](Data-Preferences)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+

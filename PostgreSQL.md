@@ -31,6 +31,7 @@ Default schema in editor features is `public`.
 
 ## Related
 
-- [Supported Databases](Supported-Databases.md)
-- [Object Operations](Object-Operations.md)
-- [Table Info Panel](Table-Info-Panel.md)
+- [Supported Databases](Supported-Databases)
+- [Object Operations](Object-Operations)
+- [Table Info Panel](Table-Info-Panel)
+

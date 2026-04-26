@@ -29,5 +29,6 @@ This creates a new commit (if Git tracking is enabled), so the restoration itsel
 
 ## Related
 
-- [Viewing History and Diffs](Viewing-History-and-Diffs.md)
-- [Manual Commits](Manual-Commits.md)
+- [Viewing History and Diffs](Viewing-History-and-Diffs)
+- [Manual Commits](Manual-Commits)
+

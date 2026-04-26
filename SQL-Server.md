@@ -30,6 +30,7 @@ Default schema in SQL Server mode is `dbo`.
 
 ## Related
 
-- [Supported Databases](Supported-Databases.md)
-- [Writing and Running Queries](Writing-and-Running-Queries.md)
-- [Object Operations](Object-Operations.md)
+- [Supported Databases](Supported-Databases)
+- [Writing and Running Queries](Writing-and-Running-Queries)
+- [Object Operations](Object-Operations)
+

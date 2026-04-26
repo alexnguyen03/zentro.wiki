@@ -36,7 +36,7 @@ The left panel lists the five available environments:
 For each environment you want to use:
 
 1. Select the environment in the left list.
-2. In the right panel, pick an existing connection profile from the tree **or** click **+ New** to create one inline (see [Connecting to a Database](Connecting-to-a-Database.md)).
+2. In the right panel, pick an existing connection profile from the tree **or** click **+ New** to create one inline (see [Connecting to a Database](Connecting-to-a-Database)).
 3. Select the target database from the picker that appears.
 4. A green dot appears next to the environment when it is bound.
 
@@ -57,3 +57,4 @@ Click the environment badge in the toolbar → **Configure bindings**, or open t
 ## Deleting a Project
 
 In the Project Hub, hover the project card and click the three-dot menu → **Delete**. This removes the project from the registry. It does **not** delete the storage folder on disk.
+

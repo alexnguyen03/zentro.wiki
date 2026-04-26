@@ -38,5 +38,6 @@ Defines from which environment level (`Local` to `Production`) destructive opera
 
 ## Related
 
-- [Environment Management](Environment-Management.md)
-- [Notifications](Notifications.md)
+- [Environment Management](Environment-Management)
+- [Notifications](Notifications)
+

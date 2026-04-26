@@ -17,10 +17,10 @@ All 4 drivers implement the same core capabilities in the app:
 
 ## Driver-Specific Pages
 
-- [PostgreSQL](PostgreSQL.md)
-- [MySQL](MySQL.md)
-- [SQL Server](SQL-Server.md)
-- [SQLite](SQLite.md)
+- [PostgreSQL](PostgreSQL)
+- [MySQL](MySQL)
+- [SQL Server](SQL-Server)
+- [SQLite](SQLite)
 
 ## Quick Feature Matrix
 
@@ -35,6 +35,7 @@ All 4 drivers implement the same core capabilities in the app:
 
 ## Related
 
-- [Connecting to a Database](Connecting-to-a-Database.md)
-- [Managing Connection Profiles](Managing-Connection-Profiles.md)
-- [Database Driver System](Database-Driver-System.md)
+- [Connecting to a Database](Connecting-to-a-Database)
+- [Managing Connection Profiles](Managing-Connection-Profiles)
+- [Database Driver System](Database-Driver-System)
+

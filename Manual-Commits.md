@@ -31,6 +31,7 @@ After success, staged files are cleared and history is refreshed.
 
 ## Related
 
-- [Enabling Git Tracking](Enabling-Git-Tracking.md)
-- [Viewing History and Diffs](Viewing-History-and-Diffs.md)
-- [Restoring Previous Versions](Restoring-Previous-Versions.md)
+- [Enabling Git Tracking](Enabling-Git-Tracking)
+- [Viewing History and Diffs](Viewing-History-and-Diffs)
+- [Restoring Previous Versions](Restoring-Previous-Versions)
+

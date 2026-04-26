@@ -34,6 +34,7 @@ In MySQL mode, database and schema are effectively treated as the same namespace
 
 ## Related
 
-- [Supported Databases](Supported-Databases.md)
-- [Object Operations](Object-Operations.md)
-- [SQL Autocomplete](SQL-Autocomplete.md)
+- [Supported Databases](Supported-Databases)
+- [Object Operations](Object-Operations)
+- [SQL Autocomplete](SQL-Autocomplete)
+

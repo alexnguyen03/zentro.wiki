@@ -150,4 +150,5 @@ ExecuteQuery(tabID, query)
 
 ## Driver interface
 
-See [`Database-Driver-System.md`](Database-Driver-System.md) for the full driver interface and how to add a new driver.
+See [`Database-Driver-System.md`](Database-Driver-System) for the full driver interface and how to add a new driver.
+

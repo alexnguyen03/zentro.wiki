@@ -32,8 +32,8 @@ When Git tracking is active, Zentro automatically creates a Git commit each time
 
 For manual commits and restore workflows, see:
 
-- [Manual Commits](Manual-Commits.md)
-- [Restoring Previous Versions](Restoring-Previous-Versions.md)
+- [Manual Commits](Manual-Commits)
+- [Restoring Previous Versions](Restoring-Previous-Versions)
 
 ## What Is Tracked
 
@@ -47,3 +47,4 @@ Connection credentials and application configuration files are stored separately
 ## Editing .gitignore
 
 Click the **.gitignore** button (file-code icon) in the Source Control panel toolbar to open the `.gitignore` file in a query tab. Edit as needed and save the tab to write the changes to disk. This lets you exclude specific files from Git tracking.
+

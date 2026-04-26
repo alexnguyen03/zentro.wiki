@@ -45,7 +45,7 @@ You can also select a range of cells with the mouse and use **Ctrl+C** to copy t
 
 ## Row Detail
 
-Click any row to open the **Row Detail** sidebar on the right, which shows all column values expanded. See [Row Detail View](Row-Detail-View.md).
+Click any row to open the **Row Detail** sidebar on the right, which shows all column values expanded. See [Row Detail View](Row-Detail-View).
 
 ## Navigating Large Results
 
@@ -60,3 +60,4 @@ Click any row to open the **Row Detail** sidebar on the right, which shows all c
 | Arrow keys | Move the selected cell |
 | Ctrl+C | Copy selected cell(s) |
 | Ctrl+J | Toggle the result panel visibility |
+
