@@ -1,4 +1,4 @@
-## Zentro Wiki
+## Zentro Documentation
 
 **[Home](Home)**
 
